@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navya Gajavelli - Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6366f1',
+                        secondary: '#8b5cf6',
+                        accent: '#06b6d4',
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-2xl font-bold text-primary">Navya Gajavelli</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-primary transition-colors duration-200 font-medium">Home</a>
+                    <a href="portfolio.html" class="text-gray-700 hover:text-primary transition-colors duration-200 font-medium">Portfolio</a>
+                    <a href="resume.html" class="text-gray-700 hover:text-primary transition-colors duration-200 font-medium">Resume</a>
+                    <a href="blog.html" class="text-gray-700 hover:text-primary transition-colors duration-200 font-medium">Blog</a>
+                    <a href="#contact" class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition-colors duration-200">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-primary">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="block px-3 py-2 text-gray-700 hover:text-primary">Home</a>
+                <a href="portfolio.html" class="block px-3 py-2 text-gray-700 hover:text-primary">Portfolio</a>
+                <a href="resume.html" class="block px-3 py-2 text-gray-700 hover:text-primary">Resume</a>
+                <a href="blog.html" class="block px-3 py-2 text-gray-700 hover:text-primary">Blog</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-700 hover:text-primary">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-20 pb-16 bg-gradient-to-br from-indigo-50 via-white to-cyan-50 relative z-5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center justify-between">
+                <div class="lg:w-1/2 mb-10 lg:mb-0">
+                    <h1 class="text-5xl lg:text-6xl font-bold text-primary mb-6 leading-tight">
+                        Hi, I'm Navya
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        A passionate student dedicated to innovation, learning, and making a positive impact through technology and leadership.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="portfolio.html" class="bg-primary text-white px-8 py-3 rounded-lg hover:bg-indigo-700 transition-all duration-200 text-center font-medium">
+                            View My Work
+                        </a>
+                        <a href="#contact" class="border-2 border-primary text-primary px-8 py-3 rounded-lg hover:bg-primary hover:text-white transition-all duration-200 text-center font-medium">
+                            Get In Touch
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 flex justify-center">
+                    <div class="relative">
+                        <div class="w-80 h-80 bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center">
+                            <div class="w-72 h-72 bg-white rounded-full flex items-center justify-center">
+                                <img src="https://media.licdn.com/dms/image/v2/D4E03AQFDHKTHr7drmQ/profile-displayphoto-scale_200_200/B4EZiz0pv5HgAY-/0/1755363581688?e=1759363200&v=beta&t=8cNO4gqwpvQ9koM1V0nTynrH3Du0vjpltfFr8InotFw" alt="Navya Gajavelli" class="w-72 h-72 rounded-full object-cover">
+                            </div>
+                        </div>
+                        <div class="absolute -top-4 -right-4 w-24 h-24 bg-accent rounded-full opacity-20 animate-pulse"></div>
+                        <div class="absolute -bottom-4 -left-4 w-16 h-16 bg-secondary rounded-full opacity-30 animate-pulse"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-16 bg-white relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">About Me</h2>
+                <div class="w-24 h-1 bg-primary mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-6">My Journey</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        I am a dedicated student with a passion for technology, innovation, and making a meaningful impact in my community. My academic journey has been driven by curiosity and a desire to solve complex problems through creative thinking and collaboration.
+                    </p>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Through various projects and experiences, I've developed strong leadership skills and a deep appreciation for the intersection of technology and social impact. I believe in the power of education and innovation to create positive change.
+                    </p>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium">Leadership</span>
+                        <span class="bg-secondary/10 text-secondary px-4 py-2 rounded-full text-sm font-medium">Innovation</span>
+                        <span class="bg-accent/10 text-accent px-4 py-2 rounded-full text-sm font-medium">Technology</span>
+                        <span class="bg-green-100 text-green-700 px-4 py-2 rounded-full text-sm font-medium">Problem Solving</span>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="bg-gradient-to-br from-primary/5 to-primary/10 p-6 rounded-xl">
+                        <i class="fas fa-graduation-cap text-3xl text-primary mb-4"></i>
+                        <h4 class="font-semibold text-gray-900 mb-2">Academic Excellence</h4>
+                        <p class="text-gray-600 text-sm">Committed to maintaining high academic standards while pursuing meaningful learning experiences.</p>
+                    </div>
+                    <div class="bg-gradient-to-br from-secondary/5 to-secondary/10 p-6 rounded-xl">
+                        <i class="fas fa-users text-3xl text-secondary mb-4"></i>
+                        <h4 class="font-semibold text-gray-900 mb-2">Community Impact</h4>
+                        <p class="text-gray-600 text-sm">Actively involved in initiatives that create positive change in my community.</p>
+                    </div>
+                    <div class="bg-gradient-to-br from-accent/5 to-accent/10 p-6 rounded-xl">
+                        <i class="fas fa-lightbulb text-3xl text-accent mb-4"></i>
+                        <h4 class="font-semibold text-gray-900 mb-2">Creative Thinking</h4>
+                        <p class="text-gray-600 text-sm">Approaching challenges with innovative solutions and fresh perspectives.</p>
+                    </div>
+                    <div class="bg-gradient-to-br from-green-50 to-green-100 p-6 rounded-xl">
+                        <i class="fas fa-rocket text-3xl text-green-600 mb-4"></i>
+                        <h4 class="font-semibold text-gray-900 mb-2">Future Goals</h4>
+                        <p class="text-gray-600 text-sm">Aspiring to make a meaningful impact through technology and leadership.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Statement -->
+    <section class="py-16 bg-gradient-to-r from-primary to-secondary relative z-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-white mb-8">My Mission</h2>
+            <p class="text-xl text-indigo-100 leading-relaxed">
+                "To leverage technology and innovation as tools for positive change, while continuously learning and growing to make a meaningful impact in my community and beyond. I believe in the power of collaboration, creativity, and perseverance to solve the challenges of tomorrow."
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-50 relative z-30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Get In Touch</h2>
+                <p class="text-xl text-gray-600">Let's connect and explore opportunities together</p>
+            </div>
+            <div class="max-w-4xl mx-auto">
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <div class="bg-primary/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-envelope text-2xl text-primary"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-2">Email</h3>
+                        <a href="mailto:navya@example.com" class="text-primary hover:text-indigo-700 transition-colors">navya@example.com</a>
+                    </div>
+                    <div class="text-center">
+                        <div class="bg-secondary/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fab fa-linkedin text-2xl text-secondary"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-2">LinkedIn</h3>
+                        <a href="https://www.linkedin.com/in/navya-gajavelli-073256372/" target="_blank" rel="noopener noreferrer" class="text-secondary hover:text-purple-700 transition-colors">linkedin.com/in/navya-gajavelli</a>
+                    </div>
+                    <div class="text-center">
+                        <div class="bg-accent/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fab fa-github text-2xl text-accent"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-2">GitHub</h3>
+                        <a href="https://github.com/navya-gajavelli" class="text-accent hover:text-cyan-700 transition-colors">github.com/navya-gajavelli</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <p class="text-gray-400">&copy; 2024 Navya Gajavelli. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

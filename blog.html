@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navya Gajavelli - Blog</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6366f1',
+                        secondary: '#8b5cf6',
+                        accent: '#06b6d4',
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-2xl font-bold text-primary">Navya Gajavelli</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-primary transition-colors duration-200 font-medium">Home</a>
+                    <a href="portfolio.html" class="text-gray-700 hover:text-primary transition-colors duration-200 font-medium">Portfolio</a>
+                    <a href="resume.html" class="text-gray-700 hover:text-primary transition-colors duration-200 font-medium">Resume</a>
+                    <a href="blog.html" class="text-primary font-medium">Blog</a>
+                    <a href="index.html#contact" class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition-colors duration-200">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-primary">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="block px-3 py-2 text-gray-700 hover:text-primary">Home</a>
+                <a href="portfolio.html" class="block px-3 py-2 text-gray-700 hover:text-primary">Portfolio</a>
+                <a href="resume.html" class="block px-3 py-2 text-gray-700 hover:text-primary">Resume</a>
+                <a href="blog.html" class="block px-3 py-2 text-primary">Blog</a>
+                <a href="index.html#contact" class="block px-3 py-2 text-gray-700 hover:text-primary">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-24 pb-12 bg-gradient-to-br from-indigo-50 via-white to-cyan-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-5xl font-bold text-gray-900 mb-6">Reflections & Insights</h1>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                Sharing my thoughts on learning, growth, and the journey of discovery through academics and life experiences.
+            </p>
+        </div>
+    </section>
+
+    <!-- Featured Post -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Featured Post</h2>
+                <div class="w-24 h-1 bg-primary mx-auto"></div>
+            </div>
+            
+            <div class="bg-gradient-to-br from-primary/5 to-secondary/5 rounded-2xl p-8 md:p-12">
+                <div class="max-w-4xl mx-auto">
+                    <div class="flex items-center mb-6">
+                        <span class="bg-primary text-white px-4 py-2 rounded-full text-sm font-medium">Featured</span>
+                        <span class="text-gray-500 ml-4">December 15, 2024</span>
+                    </div>
+                    <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+                        The Intersection of Science and Social Impact: Lessons from My Research Journey
+                    </h3>
+                    <p class="text-lg text-gray-700 leading-relaxed mb-8">
+                        This summer's research internship taught me that the most meaningful scientific discoveries happen when we ask not just "how" but "why does this matter?" Working on sustainable chemical processes opened my eyes to the responsibility scientists have to consider the broader implications of their work...
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center space-x-4">
+                            <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm">Research</span>
+                            <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">Sustainability</span>
+                            <span class="bg-purple-100 text-purple-700 px-3 py-1 rounded-full text-sm">Career</span>
+                        </div>
+                        <a href="#" class="text-primary hover:text-indigo-700 font-medium">
+                            Read Full Post <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Posts Grid -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Recent Posts</h2>
+                <div class="w-24 h-1 bg-primary mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Blog Post 1 -->
+                <article class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center">
+                        <i class="fas fa-users text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm font-medium">Leadership</span>
+                            <span class="text-gray-500 text-sm ml-4">Dec 10, 2024</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">
+                            Leading Through Uncertainty: My Experience as Student Council President
+                        </h3>
+                        <p class="text-gray-600 mb-4">
+                            Navigating the challenges of student leadership during unprecedented times taught me valuable lessons about adaptability, communication, and the importance of listening to diverse perspectives...
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500">5 min read</span>
+                            <a href="#" class="text-primary hover:text-indigo-700 font-medium">Read More</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center">
+                        <i class="fas fa-lightbulb text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-medium">Innovation</span>
+                            <span class="text-gray-500 text-sm ml-4">Dec 5, 2024</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">
+                            Why I Chose STEM: Finding Purpose in Problem-Solving
+                        </h3>
+                        <p class="text-gray-600 mb-4">
+                            My passion for STEM didn't start with perfect test scores or natural talent. It began with curiosity and a desire to understand how things work, which eventually evolved into a mission to solve real-world problems...
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500">7 min read</span>
+                            <a href="#" class="text-primary hover:text-indigo-700 font-medium">Read More</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center">
+                        <i class="fas fa-mountain text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-purple-100 text-purple-700 px-3 py-1 rounded-full text-sm font-medium">Growth</span>
+                            <span class="text-gray-500 text-sm ml-4">Nov 28, 2024</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">
+                            Overcoming Imposter Syndrome in Academic Competitions
+                        </h3>
+                        <p class="text-gray-600 mb-4">
+                            Standing at the Science Olympiad nationals, I felt like I didn't belong. This feeling of inadequacy taught me more about resilience and self-confidence than any textbook ever could...
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500">6 min read</span>
+                            <a href="#" class="text-primary hover:text-indigo-700 font-medium">Read More</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Post 4 -->
+                <article class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-red-400 to-red-600 flex items-center justify-center">
+                        <i class="fas fa-heart text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-sm font-medium">Community</span>
+                            <span class="text-gray-500 text-sm ml-4">Nov 20, 2024</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">
+                            The Ripple Effect: How Tutoring Changed My Perspective on Education
+                        </h3>
+                        <p class="text-gray-600 mb-4">
+                            What started as a way to earn community service hours became a transformative experience that reshaped my understanding of learning, teaching, and the power of mentorship...
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500">8 min read</span>
+                            <a href="#" class="text-primary hover:text-indigo-700 font-medium">Read More</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Post 5 -->
+                <article class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-cyan-400 to-cyan-600 flex items-center justify-center">
+                        <i class="fas fa-code text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-cyan-100 text-cyan-700 px-3 py-1 rounded-full text-sm font-medium">Technology</span>
+                            <span class="text-gray-500 text-sm ml-4">Nov 15, 2024</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">
+                            Building My First App: Lessons in Persistence and User-Centered Design
+                        </h3>
+                        <p class="text-gray-600 mb-4">
+                            Creating the Study Buddy app taught me that good software isn't just about clean code—it's about understanding real human needs and iterating based on feedback...
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500">10 min read</span>
+                            <a href="#" class="text-primary hover:text-indigo-700 font-medium">Read More</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Post 6 -->
+                <article class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-orange-400 to-orange-600 flex items-center justify-center">
+                        <i class="fas fa-seedling text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-orange-100 text-orange-700 px-3 py-1 rounded-full text-sm font-medium">Sustainability</span>
+                            <span class="text-gray-500 text-sm ml-4">Nov 8, 2024</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">
+                            Small Actions, Big Impact: Launching Our School's Sustainability Initiative
+                        </h3>
+                        <p class="text-gray-600 mb-4">
+                            Sometimes the biggest changes start with the smallest steps. Our campus sustainability program began with a simple question: "What if we could reduce our waste by just 10%?"
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500">6 min read</span>
+                            <a href="#" class="text-primary hover:text-indigo-700 font-medium">Read More</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">What Others Say</h2>
+                <div class="w-24 h-1 bg-primary mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gradient-to-br from-primary/5 to-primary/10 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-primary"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-900">Dr. Sarah Johnson</h4>
+                            <p class="text-gray-600 text-sm">Chemistry Professor</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">
+                        "Navya's dedication to research and her ability to think critically about complex problems make her an exceptional student. Her work on sustainable chemistry shows real promise."
+                    </p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-secondary/5 to-secondary/10 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-secondary/20 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-secondary"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-900">Mr. David Chen</h4>
+                            <p class="text-gray-600 text-sm">Computer Science Teacher</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">
+                        "In my 15 years of teaching, I've rarely seen a student combine technical skill with such genuine care for how technology can help others. Navya is truly special."
+                    </p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-accent/5 to-accent/10 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-accent/20 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-accent"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-900">Ms. Lisa Rodriguez</h4>
+                            <p class="text-gray-600 text-sm">Principal</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">
+                        "Navya's leadership as Student Council President has been transformative. She listens, collaborates, and always puts the student body's needs first."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="py-16 bg-gradient-to-r from-primary to-secondary">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-white mb-4">Stay Updated</h2>
+            <p class="text-xl text-indigo-100 mb-8">
+                Subscribe to get notified when I publish new reflections and insights.
+            </p>
+            <div class="max-w-md mx-auto">
+                <div class="flex gap-4">
+                    <input type="email" placeholder="Enter your email" class="flex-1 px-4 py-3 rounded-lg border-0 focus:ring-2 focus:ring-white focus:outline-none">
+                    <button class="bg-white text-primary px-6 py-3 rounded-lg hover:bg-gray-100 transition-colors duration-200 font-medium">
+                        Subscribe
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <p class="text-gray-400">&copy; 2024 Navya Gajavelli. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navya Gajavelli - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6366f1',
+                        secondary: '#8b5cf6',
+                        accent: '#06b6d4',
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-2xl font-bold text-primary">Navya Gajavelli</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-primary transition-colors duration-200 font-medium">Home</a>
+                    <a href="portfolio.html" class="text-primary font-medium">Portfolio</a>
+                    <a href="resume.html" class="text-gray-700 hover:text-primary transition-colors duration-200 font-medium">Resume</a>
+                    <a href="blog.html" class="text-gray-700 hover:text-primary transition-colors duration-200 font-medium">Blog</a>
+                    <a href="index.html#contact" class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition-colors duration-200">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-primary">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="block px-3 py-2 text-gray-700 hover:text-primary">Home</a>
+                <a href="portfolio.html" class="block px-3 py-2 text-primary">Portfolio</a>
+                <a href="resume.html" class="block px-3 py-2 text-gray-700 hover:text-primary">Resume</a>
+                <a href="blog.html" class="block px-3 py-2 text-gray-700 hover:text-primary">Blog</a>
+                <a href="index.html#contact" class="block px-3 py-2 text-gray-700 hover:text-primary">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-24 pb-12 bg-gradient-to-br from-indigo-50 via-white to-cyan-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-5xl font-bold text-gray-900 mb-6">My Portfolio</h1>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                A showcase of my academic projects, extracurricular achievements, and personal initiatives that demonstrate my passion for learning and innovation.
+            </p>
+        </div>
+    </section>
+
+    <!-- Portfolio Navigation -->
+    <section class="py-8 bg-white border-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap justify-center gap-4">
+                <button onclick="filterProjects('all')" class="filter-btn active bg-primary text-white px-6 py-2 rounded-full font-medium transition-all duration-200">All Projects</button>
+                <button onclick="filterProjects('academic')" class="filter-btn bg-gray-200 text-gray-700 hover:bg-gray-300 px-6 py-2 rounded-full font-medium transition-all duration-200">Academic</button>
+                <button onclick="filterProjects('extracurricular')" class="filter-btn bg-gray-200 text-gray-700 hover:bg-gray-300 px-6 py-2 rounded-full font-medium transition-all duration-200">Extracurricular</button>
+                <button onclick="filterProjects('personal')" class="filter-btn bg-gray-200 text-gray-700 hover:bg-gray-300 px-6 py-2 rounded-full font-medium transition-all duration-200">Personal</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="projects-grid">
+                
+                <!-- Academic Project 1 -->
+                <div class="project-card academic bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center">
+                        <i class="fas fa-flask text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm font-medium">Academic</span>
+                            <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-medium ml-2">Chemistry</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Advanced Chemistry Research</h3>
+                        <p class="text-gray-600 mb-4">Conducted independent research on sustainable chemical processes, resulting in a comprehensive analysis of green chemistry applications in industrial settings.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500">AP Chemistry</span>
+                            <a href="#" class="text-primary hover:text-indigo-700 font-medium">View Details <i class="fas fa-arrow-right ml-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Academic Project 2 -->
+                <div class="project-card academic bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center">
+                        <i class="fas fa-code text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm font-medium">Academic</span>
+                            <span class="bg-purple-100 text-purple-700 px-3 py-1 rounded-full text-sm font-medium ml-2">Computer Science</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Data Structures & Algorithms</h3>
+                        <p class="text-gray-600 mb-4">Developed efficient algorithms for sorting and searching large datasets, with implementations in Python and Java showcasing optimization techniques.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500">AP Computer Science</span>
+                            <a href="#" class="text-primary hover:text-indigo-700 font-medium">View Code <i class="fab fa-github ml-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Academic Project 3 -->
+                <div class="project-card academic bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center">
+                        <i class="fas fa-chart-line text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm font-medium">Academic</span>
+                            <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-medium ml-2">Mathematics</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Statistical Analysis Project</h3>
+                        <p class="text-gray-600 mb-4">Comprehensive statistical analysis of local environmental data, using advanced mathematical models to predict trends and patterns.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500">AP Statistics</span>
+                            <a href="#" class="text-primary hover:text-indigo-700 font-medium">View Report <i class="fas fa-file-pdf ml-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Extracurricular Project 1 -->
+                <div class="project-card extracurricular bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-pink-400 to-pink-600 flex items-center justify-center">
+                        <i class="fas fa-users text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-pink-100 text-pink-700 px-3 py-1 rounded-full text-sm font-medium">Extracurricular</span>
+                            <span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-sm font-medium ml-2">Leadership</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Student Council President</h3>
+                        <p class="text-gray-600 mb-4">Led student body initiatives, organized school-wide events, and represented student interests in administrative meetings. Increased student engagement by 40%.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500">2023-2024</span>
+                            <a href="#" class="text-primary hover:text-indigo-700 font-medium">Learn More <i class="fas fa-arrow-right ml-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Extracurricular Project 2 -->
+                <div class="project-card extracurricular bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-indigo-400 to-indigo-600 flex items-center justify-center">
+                        <i class="fas fa-trophy text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-pink-100 text-pink-700 px-3 py-1 rounded-full text-sm font-medium">Extracurricular</span>
+                            <span class="bg-indigo-100 text-indigo-700 px-3 py-1 rounded-full text-sm font-medium ml-2">Competition</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Science Olympiad Team Captain</h3>
+                        <p class="text-gray-600 mb-4">Captained the Science Olympiad team to regional championships, specializing in Chemistry Lab and Forensics events. Mentored junior team members.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500">Regional Champions</span>
+                            <a href="#" class="text-primary hover:text-indigo-700 font-medium">View Awards <i class="fas fa-medal ml-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Extracurricular Project 3 -->
+                <div class="project-card extracurricular bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-red-400 to-red-600 flex items-center justify-center">
+                        <i class="fas fa-heart text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-pink-100 text-pink-700 px-3 py-1 rounded-full text-sm font-medium">Extracurricular</span>
+                            <span class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-sm font-medium ml-2">Community Service</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Community Outreach Program</h3>
+                        <p class="text-gray-600 mb-4">Founded and led a tutoring program for underprivileged students, providing free STEM education to over 50 students in the local community.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500">200+ Hours</span>
+                            <a href="#" class="text-primary hover:text-indigo-700 font-medium">Impact Report <i class="fas fa-chart-bar ml-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Personal Project 1 -->
+                <div class="project-card personal bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-cyan-400 to-cyan-600 flex items-center justify-center">
+                        <i class="fas fa-mobile-alt text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-cyan-100 text-cyan-700 px-3 py-1 rounded-full text-sm font-medium">Personal</span>
+                            <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm font-medium ml-2">Mobile App</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Study Buddy App</h3>
+                        <p class="text-gray-600 mb-4">Developed a React Native mobile application to help students organize study sessions, track progress, and connect with study partners. Features include scheduling, progress tracking, and peer matching.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500">React Native</span>
+                            <a href="#" class="text-primary hover:text-indigo-700 font-medium">View App <i class="fas fa-external-link-alt ml-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Personal Project 2 -->
+                <div class="project-card personal bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-orange-400 to-orange-600 flex items-center justify-center">
+                        <i class="fas fa-blog text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-cyan-100 text-cyan-700 px-3 py-1 rounded-full text-sm font-medium">Personal</span>
+                            <span class="bg-orange-100 text-orange-700 px-3 py-1 rounded-full text-sm font-medium ml-2">Writing</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">STEM Education Blog</h3>
+                        <p class="text-gray-600 mb-4">Created and maintain a blog focused on making STEM concepts accessible to high school students. Features tutorials, career insights, and study tips with over 10,000 monthly readers.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500">50+ Articles</span>
+                            <a href="#" class="text-primary hover:text-indigo-700 font-medium">Read Blog <i class="fas fa-external-link-alt ml-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Personal Project 3 -->
+                <div class="project-card personal bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-teal-400 to-teal-600 flex items-center justify-center">
+                        <i class="fas fa-seedling text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-cyan-100 text-cyan-700 px-3 py-1 rounded-full text-sm font-medium">Personal</span>
+                            <span class="bg-teal-100 text-teal-700 px-3 py-1 rounded-full text-sm font-medium ml-2">Sustainability</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Eco-Friendly Initiative</h3>
+                        <p class="text-gray-600 mb-4">Launched a campus-wide sustainability program that reduced waste by 30% and implemented recycling initiatives. Created educational materials and organized awareness campaigns.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500">Environmental Impact</span>
+                            <a href="#" class="text-primary hover:text-indigo-700 font-medium">View Results <i class="fas fa-leaf ml-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Skills & Technologies</h2>
+                <p class="text-xl text-gray-600">Tools and technologies I've worked with</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fab fa-python text-2xl text-blue-600"></i>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">Programming</h3>
+                    <p class="text-gray-600 text-sm">Python, Java, JavaScript, HTML/CSS</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-chart-bar text-2xl text-green-600"></i>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">Data Analysis</h3>
+                    <p class="text-gray-600 text-sm">Excel, R, Statistical Modeling, Visualization</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-users text-2xl text-purple-600"></i>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">Leadership</h3>
+                    <p class="text-gray-600 text-sm">Team Management, Public Speaking, Event Planning</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-red-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-lightbulb text-2xl text-red-600"></i>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">Research</h3>
+                    <p class="text-gray-600 text-sm">Scientific Method, Literature Review, Analysis</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <p class="text-gray-400">&copy; 2024 Navya Gajavelli. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function filterProjects(category) {
+            const cards = document.querySelectorAll('.project-card');
+            const buttons = document.querySelectorAll('.filter-btn');
+            
+            // Update button states
+            buttons.forEach(btn => {
+                btn.classList.remove('active', 'bg-primary', 'text-white');
+                btn.classList.add('bg-gray-200', 'text-gray-700');
+            });
+            
+            event.target.classList.remove('bg-gray-200', 'text-gray-700');
+            event.target.classList.add('active', 'bg-primary', 'text-white');
+            
+            // Filter cards
+            cards.forEach(card => {
+                if (category === 'all' || card.classList.contains(category)) {
+                    card.style.display = 'block';
+                    card.style.animation = 'fadeIn 0.5s ease-in';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
